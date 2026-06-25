@@ -8,6 +8,6 @@
 
 ## Teridi dari 3 anggota kelompok
 
-- Isfahan Kaefal (202333500711)
-- Kaysano Aqsal Keefe Wibowo (202333500727)
-- Daniel Yairus Pamungkas (202333500735)
+- Isfahan Kaefal (202333500711) - APP DATA
+- Kaysano Aqsal Keefe Wibowo (202333500727) - APP UI
+- Daniel Yairus Pamungkas (202333500735) - APP LOGIC
